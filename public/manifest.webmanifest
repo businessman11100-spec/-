@@ -1,0 +1,1 @@
+{ "name": "ALPHA ORGANIZATION", "short_name": "ALPHA", "start_url": "/", "display": "standalone", "background_color": "#0c0a09", "theme_color": "#ff5a00", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

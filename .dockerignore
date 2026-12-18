@@ -1,0 +1,12 @@
+node_modules
+.git
+.github
+app
+session
+temp
+data/backups
+.env
+*.zip
+tenants
+upgrades
+versions

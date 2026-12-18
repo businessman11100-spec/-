@@ -1,0 +1,8 @@
+# Changes to these paths need review from the code owner before they can be merged.
+*                          @kingomarix58-ctrl
+/server/                   @kingomarix58-ctrl
+/modules/upgradeCentre.js  @kingomarix58-ctrl
+/modules/platform.js       @kingomarix58-ctrl
+/.github/                  @kingomarix58-ctrl
+/render.yaml               @kingomarix58-ctrl
+/Dockerfile                @kingomarix58-ctrl

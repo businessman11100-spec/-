@@ -1,0 +1,11 @@
+{
+  "cooldownSeconds": 5,
+  "maxPerMinute": 10,
+  "maxFileBytes": 5242880,
+  "maxDurationSec": 30,
+  "listPageSize": 20,
+  "showCard": true,
+  "autoRegisterNewFiles": true,
+  "deepDecodeCheck": true,
+  "importAllowedHosts": []
+}
