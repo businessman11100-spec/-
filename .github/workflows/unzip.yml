@@ -1,0 +1,23 @@
+name: Unzip batches
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip
+        run: |
+          shopt -s nullglob
+          for z in batch*.zip; do
+            unzip -o -q "$z"
+          done
+          rm -f batch*.zip
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Unpack project files"
+          git push
